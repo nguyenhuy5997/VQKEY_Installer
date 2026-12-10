@@ -1,39 +1,70 @@
-# VQKEY Firmware & VQKEY Manager
+# Tải VQKEY Manager
 
-## Tải VQKEY Manager
+Ứng dụng quản lý khóa bảo mật **VQKEY-Viettel**: passkey, vân tay, PIN, đăng nhập Windows / Linux bằng khóa, chữ ký số,
+số ngẫu nhiên lượng tử, cập nhật firmware, kiểm tra phần cứng.
 
-- **[⬇ Tải cho Windows 10 / 11 (VQKEY-Manager-Setup-0.1.0.exe, 18 MB)](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/VQKEY-Manager-Setup-0.1.0.exe)**
-- **[⬇ Tải cho Ubuntu 22.04 / 24.04 (vqkey-manager_0.1.0_amd64.deb, 15 MB)](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/vqkey-manager_0.1.0_amd64.deb)**
+Các liên kết dưới đây luôn tải **bản mới nhất**. Các bản cũ và mã SHA-256: trang
+**[Releases](https://github.com/nguyenhuy5997/VQKEY_Installer/releases)**.
 
-| Tệp | Dùng cho |
+| Hệ điều hành | Tải về |
 |---|---|
-| `VQKEY-Manager-Setup-0.1.0.exe` | Cài VQKEY Manager trên Windows 10 / 11 (64-bit) |
-| `vqkey-manager_0.1.0_amd64.deb` | Cài VQKEY Manager trên Ubuntu 22.04 / 24.04 (64-bit) |
-| `EVT2_V2.elf` | Firmware của khóa (cập nhật trong VQKEY Manager, mục **Firmware**) |
+| **Windows 10 / 11** (64-bit) | **[⬇ VQKEY-Manager-Setup.exe](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/VQKEY-Manager-Setup.exe)** |
+| **Ubuntu 22.04+, Debian 12+**, Linux Mint, Pop!_OS, Zorin… | **[⬇ vqkey-manager_amd64.deb](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/vqkey-manager_amd64.deb)** |
+| **Fedora, RHEL, openSUSE** | **[⬇ vqkey-manager.x86_64.rpm](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/vqkey-manager.x86_64.rpm)** |
+| **Bản Linux khác** (Arch, Manjaro…) | **[⬇ VQKEY-Manager-x86_64.AppImage](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/VQKEY-Manager-x86_64.AppImage)** và **[70-vqkey.rules](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/70-vqkey.rules)** |
 
-## Cài trên Windows
+Linux: cần bản phát hành từ năm 2022 trở đi (glibc 2.35+), máy 64-bit Intel / AMD.
 
-1. Tải bộ cài: [VQKEY-Manager-Setup-0.1.0.exe](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/VQKEY-Manager-Setup-0.1.0.exe).
-2. Chạy tệp vừa tải. Nếu Windows báo *"Windows protected your PC"*, bấm **More info → Run anyway** (bộ cài chưa được
-   ký số). Đồng ý khi Windows hỏi quyền quản trị.
-3. Bấm **Next** tới hết, rồi mở **VQKEY Manager** từ Start menu và cắm khóa vào.
-4. Các mục passkey, vân tay, PIN, reset cần quyền quản trị: khi app hỏi, bấm **"Mở lại với quyền quản trị"**.
+## Windows
+
+1. Tải và chạy **VQKEY-Manager-Setup.exe**.
+   - Nếu Windows báo *"Windows protected your PC"*: bấm **More info → Run anyway** (bộ cài chưa được ký số).
+   - Đồng ý khi Windows hỏi quyền quản trị.
+2. Bấm **Next** tới hết, mở **VQKEY Manager** từ Start menu và cắm khóa vào.
+3. Các mục passkey, vân tay, PIN, reset, đăng nhập Windows cần quyền quản trị: khi app hỏi, bấm **"Mở lại với quyền
+   quản trị"**.
 
 Gỡ cài đặt: **Settings → Apps → VQKEY Manager → Uninstall**.
 
-## Cài trên Ubuntu
+## Ubuntu, Debian và các bản dựa trên chúng (.deb)
 
-1. Tải bộ cài: [vqkey-manager_0.1.0_amd64.deb](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/vqkey-manager_0.1.0_amd64.deb).
-2. Mở Terminal ở thư mục chứa tệp (thường là `~/Downloads`) và chạy:
+Tải **vqkey-manager_amd64.deb**, mở Terminal ở thư mục chứa tệp (thường là `~/Downloads`) và chạy:
+```
+sudo apt install ./vqkey-manager_amd64.deb
+```
+Nhập mật khẩu của bạn khi được hỏi (khi gõ, màn hình không hiện ký tự). Mở **VQKEY Manager** từ menu ứng dụng và cắm
+khóa vào.
+
+Gỡ cài đặt: `sudo apt remove vqkey-manager`
+
+## Fedora, RHEL, openSUSE (.rpm)
+
+Tải **vqkey-manager.x86_64.rpm**, mở Terminal ở thư mục chứa tệp và chạy:
+```
+sudo dnf install ./vqkey-manager.x86_64.rpm          # Fedora, RHEL
+sudo zypper install ./vqkey-manager.x86_64.rpm       # openSUSE
+```
+Gỡ cài đặt: `sudo dnf remove vqkey-manager` (openSUSE: `sudo zypper remove vqkey-manager`)
+
+## Các bản Linux khác (AppImage)
+
+1. Tải **VQKEY-Manager-x86_64.AppImage** và **70-vqkey.rules** vào cùng một thư mục.
+2. Cài quy tắc udev một lần, để ứng dụng mở được khóa mà không cần quyền root:
    ```
-   sudo apt install ./vqkey-manager_0.1.0_amd64.deb
+   sudo cp 70-vqkey.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
    ```
-   Nhập mật khẩu của bạn khi được hỏi (khi gõ, màn hình không hiện ký tự).
-3. Mở **VQKEY Manager** từ menu ứng dụng và cắm khóa vào.
+3. Cho phép chạy và mở ứng dụng:
+   ```
+   chmod +x VQKEY-Manager-x86_64.AppImage
+   ./VQKEY-Manager-x86_64.AppImage
+   ```
+   Nếu báo thiếu FUSE: cài gói `fuse2` (Arch: `sudo pacman -S fuse2`).
 
-Gỡ cài đặt: `sudo apt remove vqkey-manager`.
+Gỡ cài đặt: xóa tệp AppImage (và `/etc/udev/rules.d/70-vqkey.rules` nếu không dùng nữa).
 
-## Cập nhật firmware
+## Lưu ý
 
-Mở VQKEY Manager → mục **Firmware** → **Lấy bản mới nhất từ GitHub** → **Cập nhật lên bản này**. Không rút khóa trong
-khi cập nhật.
+- **Đăng nhập Linux bằng khóa** (mục *Đăng nhập Linux* trong app) hiện hỗ trợ Ubuntu, Debian và các bản dựa trên chúng.
+- **Cập nhật firmware của khóa:** mở VQKEY Manager → mục **Firmware** → **Lấy bản mới nhất từ GitHub** → **Cập nhật lên
+  bản này**. Không rút khóa khi đang cập nhật.
+- **Chữ ký số** trong app là bản trình diễn (chứng thư do CA tự tạo cấp, chưa có giá trị pháp lý).
