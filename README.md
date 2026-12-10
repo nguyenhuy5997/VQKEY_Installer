@@ -1,5 +1,10 @@
 # VQKEY Firmware & VQKEY Manager
 
+## Tải VQKEY Manager
+
+- **[⬇ Tải cho Windows 10 / 11 (VQKEY-Manager-Setup-0.1.0.exe, 18 MB)](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/VQKEY-Manager-Setup-0.1.0.exe)**
+- **[⬇ Tải cho Ubuntu 22.04 / 24.04 (vqkey-manager_0.1.0_amd64.deb, 15 MB)](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/vqkey-manager_0.1.0_amd64.deb)**
+
 | Tệp | Dùng cho |
 |---|---|
 | `VQKEY-Manager-Setup-0.1.0.exe` | Cài VQKEY Manager trên Windows 10 / 11 (64-bit) |
@@ -8,7 +13,7 @@
 
 ## Cài trên Windows
 
-1. Tải `VQKEY-Manager-Setup-0.1.0.exe` (bấm vào tệp → **Download raw file**).
+1. Tải bộ cài: [VQKEY-Manager-Setup-0.1.0.exe](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/VQKEY-Manager-Setup-0.1.0.exe).
 2. Chạy tệp vừa tải. Nếu Windows báo *"Windows protected your PC"*, bấm **More info → Run anyway** (bộ cài chưa được
    ký số). Đồng ý khi Windows hỏi quyền quản trị.
 3. Bấm **Next** tới hết, rồi mở **VQKEY Manager** từ Start menu và cắm khóa vào.
@@ -18,7 +23,7 @@ Gỡ cài đặt: **Settings → Apps → VQKEY Manager → Uninstall**.
 
 ## Cài trên Ubuntu
 
-1. Tải `vqkey-manager_0.1.0_amd64.deb` (bấm vào tệp → **Download raw file**).
+1. Tải bộ cài: [vqkey-manager_0.1.0_amd64.deb](https://github.com/nguyenhuy5997/VQKEY_Firmware/raw/main/vqkey-manager_0.1.0_amd64.deb).
 2. Mở Terminal ở thư mục chứa tệp (thường là `~/Downloads`) và chạy:
    ```
    sudo apt install ./vqkey-manager_0.1.0_amd64.deb
