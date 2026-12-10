@@ -1,6 +1,6 @@
 # Tải VQKEY Manager
 
-Ứng dụng quản lý khóa bảo mật **VQKEY-Viettel**: passkey, vân tay, PIN, đăng nhập Windows / Linux bằng khóa, chữ ký số,
+Ứng dụng quản lý khóa bảo mật **VQKEY-Viettel** cho Windows, Linux và Android: passkey, vân tay, PIN, đăng nhập Windows / Linux bằng khóa, chữ ký số,
 số ngẫu nhiên lượng tử, cập nhật firmware, kiểm tra phần cứng.
 
 Các liên kết dưới đây luôn tải **bản mới nhất**. Các bản cũ và mã SHA-256: trang
@@ -11,6 +11,7 @@ Các liên kết dưới đây luôn tải **bản mới nhất**. Các bản c�
 | **Windows 10 / 11** (64-bit) | **[⬇ VQKEY-Manager-Setup.exe](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/VQKEY-Manager-Setup.exe)** |
 | **Ubuntu 22.04+, Debian 12+**, Linux Mint, Pop!_OS, Zorin… | **[⬇ vqkey-manager_amd64.deb](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/vqkey-manager_amd64.deb)** |
 | **Fedora, RHEL, openSUSE** | **[⬇ vqkey-manager.x86_64.rpm](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/vqkey-manager.x86_64.rpm)** |
+| **Android 11+** (điện thoại 64-bit) | **[⬇ VQKEY-Manager-arm64.apk](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/VQKEY-Manager-arm64.apk)** |
 | **Bản Linux khác** (Arch, Manjaro…) | **[⬇ VQKEY-Manager-x86_64.AppImage](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/VQKEY-Manager-x86_64.AppImage)** và **[70-vqkey.rules](https://github.com/nguyenhuy5997/VQKEY_Installer/releases/latest/download/70-vqkey.rules)** |
 
 Linux: cần bản phát hành từ năm 2022 trở đi (glibc 2.35+), máy 64-bit Intel / AMD.
@@ -62,9 +63,20 @@ Gỡ cài đặt: `sudo dnf remove vqkey-manager` (openSUSE: `sudo zypper remove
 
 Gỡ cài đặt: xóa tệp AppImage (và `/etc/udev/rules.d/70-vqkey.rules` nếu không dùng nữa).
 
+## Android
+
+1. Trên điện thoại, mở liên kết **VQKEY-Manager-arm64.apk** ở bảng trên để tải về, rồi mở tệp vừa tải để cài. Nếu
+   Android hỏi, cho phép trình duyệt (hoặc ứng dụng Tệp) **cài ứng dụng không rõ nguồn gốc**.
+2. Cắm khóa vào điện thoại qua **cáp hoặc đầu chuyển USB OTG** (USB-C).
+3. Android hỏi mở bằng VQKEY Manager: chọn **"Luôn mở"** và cho phép dùng USB (lần sau cắm khóa sẽ không bị hỏi lại).
+
+Tệp ứng dụng tạo ra (tệp đã ký, dữ liệu ngẫu nhiên, báo cáo) nằm trong thư mục **Download/VQKEY**. Gỡ cài đặt: giữ
+biểu tượng VQKEY Manager → **Gỡ cài đặt**.
+
 ## Lưu ý
 
 - **Đăng nhập Linux bằng khóa** (mục *Đăng nhập Linux* trong app) hiện hỗ trợ Ubuntu, Debian và các bản dựa trên chúng.
+  Trên Android không có mục đăng nhập máy tính.
 - **Cập nhật firmware của khóa:** mở VQKEY Manager → mục **Firmware** → **Lấy bản mới nhất từ GitHub** → **Cập nhật lên
   bản này**. Không rút khóa khi đang cập nhật.
 - **Chữ ký số** trong app là bản trình diễn (chứng thư do CA tự tạo cấp, chưa có giá trị pháp lý).
