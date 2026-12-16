@@ -1,7 +1,7 @@
 # Tải VQKEY Manager
 
 Ứng dụng quản lý khóa bảo mật **VQKEY-Viettel** cho Windows, Linux và Android: passkey, vân tay, PIN, đăng nhập Windows / Linux bằng khóa, chữ ký số,
-số ngẫu nhiên lượng tử, cập nhật firmware, kiểm tra phần cứng.
+két tệp, mã OTP, mã hóa đầu cuối, số ngẫu nhiên lượng tử, cập nhật firmware, kiểm tra phần cứng.
 
 Các liên kết dưới đây luôn tải **bản mới nhất**. Các bản cũ và mã SHA-256: trang
 **[Releases](https://github.com/nguyenhuy5997/VQKEY_Installer/releases)**.
@@ -79,4 +79,7 @@ biểu tượng VQKEY Manager → **Gỡ cài đặt**.
   Trên Android không có mục đăng nhập máy tính.
 - **Cập nhật firmware của khóa:** mở VQKEY Manager → mục **Firmware** → **Lấy bản mới nhất từ GitHub** → **Cập nhật lên
   bản này**. Không rút khóa khi đang cập nhật.
+- **Két tệp** (từ bản 0.7.0) cần firmware **0.3.0** trở lên và khóa đã đặt PIN. Cất **mã khôi phục** ở nơi an toàn: mất cả
+  khóa lẫn mã thì không mở được két. Reset khóa cũng xóa khóa của két.
+- **Android:** trước khi gỡ ứng dụng, dùng **Chép két sang máy khác**, vì két nằm trong ứng dụng.
 - **Chữ ký số** trong app là bản trình diễn (chứng thư do CA tự tạo cấp, chưa có giá trị pháp lý).
