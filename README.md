@@ -1,6 +1,6 @@
 # Tải VQKEY Manager
 
-Ứng dụng quản lý khóa bảo mật **VQKEY-Viettel** cho Windows, Linux và Android: passkey, vân tay, PIN, đăng nhập Windows / Linux bằng khóa, chữ ký số,
+Ứng dụng quản lý khóa bảo mật **VQKEY** cho Windows, Linux và Android: passkey, vân tay, PIN, đăng nhập Windows / Linux bằng khóa, chữ ký số,
 két tệp, mã OTP, mã hóa đầu cuối, số ngẫu nhiên lượng tử, cập nhật firmware, kiểm tra phần cứng.
 
 Các liên kết dưới đây luôn tải **bản mới nhất**. Các bản cũ và mã SHA-256: trang
