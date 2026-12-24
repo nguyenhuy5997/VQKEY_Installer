@@ -81,6 +81,9 @@ biểu tượng VQKEY Manager → **Gỡ cài đặt**.
   bản này**. Không rút khóa khi đang cập nhật.
 - **Tệp firmware:** `EVT2_V2.elf` cho khóa VQKEY, `vQRNG1.elf` cho thiết bị vQRNG (EVT1). App tự lấy đúng tệp theo thiết bị
   đang cắm và không cho nạp tệp của thiết bị khác.
+- **Ổ cài đặt** (firmware 0.7.0): cắm khóa vào máy chưa có VQKEY Manager thì hiện thêm ổ CD **VQKEY** có bộ cài.
+  Windows: bấm đúp vào ổ. Linux: `sh /media/$USER/VQKEY/install.sh`. Máy có VQKEY Manager 0.18.0 trở lên không
+  hiện ổ. Tắt hẳn: mục **Firmware** → **Ổ cài đặt**.
 - **Két tệp** (từ bản 0.7.0) cần firmware **0.3.0** trở lên và khóa đã đặt PIN. Cất **mã khôi phục** ở nơi an toàn: mất cả
   khóa lẫn mã thì không mở được két. Reset khóa cũng xóa khóa của két.
 - **Android:** trước khi gỡ ứng dụng, dùng **Chép két sang máy khác**, vì két nằm trong ứng dụng.
